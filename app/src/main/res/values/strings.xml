@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">myprojectscreens</string>
+    <string name="retry">Retry</string>
+    <string name="error_loading_products">Failed to load products</string>
+    <string name="product_price">Price: $%.2f</string>
+</resources>
