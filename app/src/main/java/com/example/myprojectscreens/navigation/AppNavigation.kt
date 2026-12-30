@@ -5,6 +5,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.myprojectscreens.screens.HomeScreen
+import com.example.myprojectscreens.screens.PracticeComposeScreen
 
 @Composable
 fun AppNavigation() {
@@ -18,7 +19,14 @@ fun AppNavigation() {
                         navController.navigate(route)
                     }
                 }
-            )
+            )}
+            composable("practice") {
+                PracticeComposeScreen(
+                    onBack = {
+                        navController.popBackStack()
+                    }
+                )
+            }
+
         }
     }
-}
