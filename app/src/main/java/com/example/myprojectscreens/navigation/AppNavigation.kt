@@ -5,6 +5,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.myprojectscreens.screens.HomeScreen
+import com.example.myprojectscreens.screens.TaskManagerScreen
 
 @Composable
 fun AppNavigation() {
@@ -19,6 +20,9 @@ fun AppNavigation() {
                     }
                 }
             )
+        }
+        composable("taskmanager") {
+            TaskManagerScreen(onBack = { navController.popBackStack() })
         }
     }
 }
