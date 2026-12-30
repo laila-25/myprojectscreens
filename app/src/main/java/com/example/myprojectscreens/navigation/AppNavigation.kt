@@ -5,6 +5,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.myprojectscreens.screens.HomeScreen
+import com.example.myprojectscreens.screens.ComposeQuadrantScreen
 
 @Composable
 fun AppNavigation() {
@@ -17,6 +18,13 @@ fun AppNavigation() {
                     if (navController.graph.findNode(route) != null) {
                         navController.navigate(route)
                     }
+                }
+            )
+        }
+        composable("quadrant") {
+            ComposeQuadrantScreen(
+                onBack = {
+                    navController.popBackStack()
                 }
             )
         }
