@@ -5,6 +5,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.myprojectscreens.screens.HomeScreen
+import com.example.myprojectscreens.screens.LemonadeScreen
 
 @Composable
 fun AppNavigation() {
@@ -19,6 +20,9 @@ fun AppNavigation() {
                     }
                 }
             )
+        }
+        composable("lemonade") {
+            LemonadeScreen(onBack = { navController.popBackStack() })
         }
     }
 }
